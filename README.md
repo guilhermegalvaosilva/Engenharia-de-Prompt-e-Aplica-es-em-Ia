@@ -16,16 +16,28 @@ Desenvolver habilidades na criação de instruções claras, eficazes e bem estr
 
 ```
 engenharia-de-prompt-e-aplica-o-em-IA-main/
-├── README.md                 # Este arquivo
-├── aula04.md                 # Otimização de Prompts (Persona + Contexto + Restrição)
-├── aula05.md                 # Refinamento de Prompts
-├── aula06.md                 # Aplicação Prática: Conceito ao Resultado
-├── aula07.ipynb              # Notebook interativo com exemplos
-├── Aula.03/                  # Primeira aula e exercícios práticos
-│   ├── Aula01-03.md         # Documentação das aulas 01-03
-│   ├── aula03-01.md         # Aula 03 - Parte 1
-│   └── Aula03-02.md         # Aula 03 - Parte 2
-└── images/                   # Imagens de referência e exemplos
+├── README.md
+├── aula01-03/
+│   └── Aula01-03.md
+├── aula03/
+│   ├── Aula03-02.md
+│   ├── aula03-01.md
+│   ├── aula03.md
+│   └── img/
+├── aula04/
+│   ├── aula04.md
+│   └── images/
+├── aula05/
+│   ├── aula05.md
+│   └── images/
+├── aula06/
+│   ├── aula06.md
+│   └── images/
+├── aula07/
+│   └── aula07.ipynb
+├── aula08/
+│   └── aula8_automacaoAI_veterano.ipynb
+└── projeto-lowcode-nocode/
 ```
 
 ---

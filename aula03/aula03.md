@@ -1,11 +1,11 @@
 [etapa01LLM.pdf]
-![alt text](/img/I.03.png)
+![alt text](img/I.03.png)
 
 [etapa02LLM.pdf]
-![alt text](/img/II.03.png)
+![alt text](img/II.03.png)
 
 [etapa03LLM.pdf]
-![alt text](/img/III.03.png)
+![alt text](img/III.03.png)
 
 ### Observação sobre a IA
 
